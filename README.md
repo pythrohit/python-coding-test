@@ -33,7 +33,7 @@ A Django-based SEO backend application that accepts a domain and keywords, runs 
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/pythrohit/python-coding-test.git
 cd valueserp_project
 ```
 
@@ -82,7 +82,7 @@ CELERY_BROKER_URL=redis://127.0.0.1:6379/0
 
 ### 5. Start Redis
 
-Using Docker (recommended):
+Using Docker:
 
 ```bash
 docker run -p 6379:6379 -d redis:7
